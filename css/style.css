@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    color: #222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    margin-left: 20px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, .6)),
+        url("https://images.unsplash.com/photo-1590490360182-c33d57733427") center/cover;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+.hero h1 {
+    font-size: 52px;
+}
+
+.hero p {
+    margin: 20px 0;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e63946;
+    color: #fff;
+    padding: 12px 24px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.section {
+    padding: 70px 40px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: grid;
+    gap: 25px;
+}
+
+.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+    border: 1px solid #ddd;
+    padding: 25px;
+    background: #fff;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.stats {
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+.stats h2 {
+    font-size: 42px;
+    color: #e63946;
+}
+
+footer {
+    background: #111;
+    color: #ccc;
+    padding: 50px 40px;
+}
+
+footer .grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+footer h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #777;
+}
